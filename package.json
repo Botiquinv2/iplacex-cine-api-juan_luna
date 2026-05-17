@@ -1,0 +1,17 @@
+{
+  "name": "iplacex-cine-api-juan_luna",
+  "version": "1",
+  "description": "API REST para administración de películas favoritas de trabajadores y colaboradores en Iplacex",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Iplacex - Juan Luna",
+  "license": "Apache",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "mongodb": "^7.2.0"
+  }
+}
